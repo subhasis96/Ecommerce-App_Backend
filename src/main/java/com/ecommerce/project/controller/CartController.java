@@ -25,6 +25,9 @@ public class CartController {
     @Autowired
     private CartService cartService;
 
+    //Test
+    List<String> names = Arrays.asList("John", "Jane");
+
     @PostMapping("/carts/products/{productId}/quantity/{quantity}")
     public ResponseEntity<CartDTO> addProductToCart(@PathVariable Long productId,
                                                     @PathVariable Integer quantity){
